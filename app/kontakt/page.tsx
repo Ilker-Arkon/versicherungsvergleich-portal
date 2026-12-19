@@ -86,6 +86,9 @@ export default function KontaktPage() {
                 <p className="text-sm text-slate-600">
                   {CUSTOMER_PROFILE.zip} {CUSTOMER_PROFILE.city}
                 </p>
+                <p className="text-sm text-slate-600">
+                  {CUSTOMER_PROFILE.country}
+                </p>
               </div>
             </div>
 

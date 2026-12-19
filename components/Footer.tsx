@@ -92,7 +92,7 @@ export default function Footer() {
               </p>
               <p className="flex items-center">
                 <MapPin className="w-3.5 h-3.5 mr-2 text-blue-400" />
-                {CUSTOMER_PROFILE.street}, {CUSTOMER_PROFILE.zip} {CUSTOMER_PROFILE.city}
+                {CUSTOMER_PROFILE.street}, {CUSTOMER_PROFILE.zip} {CUSTOMER_PROFILE.city}, {CUSTOMER_PROFILE.country}
               </p>
               <p className="flex items-center">
                 <Clock className="w-3.5 h-3.5 mr-2 text-blue-400" />

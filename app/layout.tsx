@@ -117,7 +117,7 @@ export default function RootLayout({
                   streetAddress: CUSTOMER_PROFILE.street,
                   postalCode: CUSTOMER_PROFILE.zip,
                   addressLocality: CUSTOMER_PROFILE.city,
-                  addressCountry: "DE",
+                  addressCountry: "TR",
                 },
                 contactPoint: {
                   "@type": "ContactPoint",

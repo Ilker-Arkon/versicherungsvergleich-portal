@@ -82,6 +82,7 @@ export default function ImpressumPage() {
               <p>{CUSTOMER_PROFILE.name}</p>
               <p>{CUSTOMER_PROFILE.street}</p>
               <p>{CUSTOMER_PROFILE.zip} {CUSTOMER_PROFILE.city}</p>
+              <p>{CUSTOMER_PROFILE.country}</p>
             </div>
           </div>
         </div>

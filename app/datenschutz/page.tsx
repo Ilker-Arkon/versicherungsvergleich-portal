@@ -32,6 +32,7 @@ export default function DatenschutzPage() {
               <p>SicherTarif Direkt</p>
               <p>{CUSTOMER_PROFILE.street}</p>
               <p>{CUSTOMER_PROFILE.zip} {CUSTOMER_PROFILE.city}</p>
+              <p>{CUSTOMER_PROFILE.country}</p>
               <p>Telefon: {CUSTOMER_PROFILE.phone}</p>
               <p>E-Mail: {CUSTOMER_PROFILE.email}</p>
             </div>
