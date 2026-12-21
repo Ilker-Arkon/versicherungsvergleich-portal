@@ -177,7 +177,20 @@ export default function Footer() {
       <div className="bg-slate-950/90 py-5 border-t border-slate-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500 gap-3">
           <p>© {new Date().getFullYear()} SicherTarif · Inhaber: {CUSTOMER_PROFILE.name}. Alle Rechte vorbehalten.</p>
-          <span className="flex items-center"><ShieldCheck className="w-3.5 h-3.5 mr-1 text-emerald-500" /> Geprüfte Vergleichsstandards</span>
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+            <span className="flex items-center"><ShieldCheck className="w-3.5 h-3.5 mr-1 text-emerald-500" /> Geprüfte Vergleichsstandards</span>
+            <span>
+              Webdesign:{' '}
+              <a
+                href="https://arkondigicomtech.de"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-slate-400 hover:text-white transition-colors"
+              >
+                Arkon DigiComTech
+              </a>
+            </span>
+          </div>
         </div>
       </div>
     </footer>
